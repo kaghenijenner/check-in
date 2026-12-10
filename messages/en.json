@@ -1,17 +1,100 @@
 {
   "Metadata": {
-    "title": "My Application",
-    "description": "A modern web application"
-  },
-  "HomePage": {
-    "title": "Welcome",
-    "description": "This is the home page"
-  },
-  "Home": {
-    "title": "Welcome to my app"
+    "title": "Check-In | Daily Goals & Accountability",
+    "description": "A check-in app for daily tasks, monthly goals, accountability partners, and automated email reminders when tasks are overdue."
   },
   "Navigation": {
     "home": "Home",
-    "about": "About"
+    "about": "About",
+    "login": "Login",
+    "register": "Register",
+    "logoAlt": "Check-In logo",
+    "toggleMenu": "Toggle menu",
+    "closeMenu": "Close menu",
+    "language": "Language"
+  },
+  "HomePage": {
+    "title": "Welcome",
+    "description": "This is the home page",
+    "hero": {
+      "title": "A check-in app that keeps your daily and monthly goals on track.",
+      "description": "Set tasks, goals, or recurring monthly targets, then check them off as you complete them. Add an accountability partner who gets notified too, so you never have to stay on track alone.",
+      "start": "Start checking in",
+      "seeFlow": "See the flow"
+    },
+    "features": {
+      "daily": {
+        "title": "Daily",
+        "description": "Keep habits visible"
+      },
+      "monthly": {
+        "title": "Monthly",
+        "description": "Track long-term goals"
+      },
+      "partner": {
+        "title": "Partner",
+        "description": "Stay accountable together"
+      }
+    },
+    "dashboard": {
+      "eyebrow": "Check-in dashboard",
+      "title": "Tasks, goals, reminders",
+      "live": "Live",
+      "todayProgress": "Today’s progress",
+      "reminderFlow": "Reminder flow",
+      "overdue": "Task not checked in by the deadline",
+      "emailUser": "Email sent to the user",
+      "emailPartner": "Email sent to the accountability partner",
+      "builtFor": "Built for",
+      "audience": "People who want structure and accountability",
+      "tags": {
+        "dailyTasks": "Daily tasks",
+        "monthlyGoals": "Monthly goals",
+        "emailAlerts": "Email alerts"
+      }
+    },
+    "sections": {
+      "daily": {
+        "eyebrow": "Daily check-ins",
+        "title": "Build a simple habit you can actually repeat.",
+        "description": "Add your tasks for the day, mark them complete, and keep your momentum visible instead of letting important work disappear.",
+        "tags": {
+          "taskLists": "Task lists",
+          "dailyReminders": "Daily reminders",
+          "progressTracking": "Progress tracking"
+        }
+      },
+      "accountability": {
+        "eyebrow": "Accountability partners",
+        "title": "Let another person help keep you honest.",
+        "description": "Invite someone you trust, let them see your missed check-ins, and automatically notify both of you when a task is overdue.",
+        "tags": {
+          "partnerInvites": "Partner invites",
+          "emailAlerts": "Email alerts",
+          "sharedAccountability": "Shared accountability"
+        }
+      }
+    },
+    "cards": {
+      "dailyMonthly": {
+        "title": "Daily and monthly tasks",
+        "description": "Keep short-term habits and long-term goals in one place so nothing gets lost."
+      },
+      "partnerSupport": {
+        "title": "Accountability partner support",
+        "description": "Invite someone to help you stay consistent and receive alerts when check-ins are missed."
+      },
+      "emailReminders": {
+        "title": "Automatic email reminders",
+        "description": "Notify the user and their partner when a task passes the time they specified."
+      }
+    }
+  },
+  "Auth": {
+    "loginPage": "Login Page",
+    "registerPage": "Register Page"
+  },
+  "Footer": {
+    "rights": "All rights reserved."
   }
 }

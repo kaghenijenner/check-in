@@ -1,17 +1,100 @@
 {
   "Metadata": {
-    "title": "Mon Application",
-    "description": "Une application Web moderne"
-  },
-  "HomePage": {
-    "title": "Bienvenue",
-    "description": "Ceci est la page d'accueil"
-  },
-  "Home": {
-    "title": "Bienvenue sur mon application"
+    "title": "Check-In | Objectifs quotidiens et responsabilisation",
+    "description": "Une application de check-in pour les tâches quotidiennes, les objectifs mensuels, les partenaires de responsabilisation et les rappels automatiques par e-mail lorsque les tâches sont en retard."
   },
   "Navigation": {
     "home": "Accueil",
-    "about": "À propos"
+    "about": "À propos",
+    "login": "Connexion",
+    "register": "Inscription",
+    "logoAlt": "Logo Check-In",
+    "toggleMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "language": "Langue"
+  },
+  "HomePage": {
+    "title": "Bienvenue",
+    "description": "Ceci est la page d'accueil",
+    "hero": {
+      "title": "Une application de check-in qui garde vos objectifs quotidiens et mensuels sur la bonne voie.",
+      "description": "Définissez des tâches, des objectifs ou des cibles mensuelles récurrentes, puis cochez-les au fur et à mesure que vous les accomplissez. Ajoutez un partenaire de responsabilisation qui est également averti, afin de ne jamais rester seul sur la bonne voie.",
+      "start": "Commencer à faire vos check-ins",
+      "seeFlow": "Voir le fonctionnement"
+    },
+    "features": {
+      "daily": {
+        "title": "Quotidien",
+        "description": "Gardez vos habitudes visibles"
+      },
+      "monthly": {
+        "title": "Mensuel",
+        "description": "Suivez vos objectifs à long terme"
+      },
+      "partner": {
+        "title": "Partenaire",
+        "description": "Restez responsable ensemble"
+      }
+    },
+    "dashboard": {
+      "eyebrow": "Tableau de bord de check-in",
+      "title": "Tâches, objectifs, rappels",
+      "live": "En direct",
+      "todayProgress": "Progression du jour",
+      "reminderFlow": "Flux de rappel",
+      "overdue": "Tâche non cochée avant l'échéance",
+      "emailUser": "E-mail envoyé à l'utilisateur",
+      "emailPartner": "E-mail envoyé au partenaire de responsabilisation",
+      "builtFor": "Conçu pour",
+      "audience": "Les personnes qui recherchent de la structure et de la responsabilisation",
+      "tags": {
+        "dailyTasks": "Tâches quotidiennes",
+        "monthlyGoals": "Objectifs mensuels",
+        "emailAlerts": "Alertes e-mail"
+      }
+    },
+    "sections": {
+      "daily": {
+        "eyebrow": "Check-ins quotidiens",
+        "title": "Créez une habitude simple que vous pouvez vraiment répéter.",
+        "description": "Ajoutez vos tâches du jour, marquez-les comme terminées et gardez votre élan visible au lieu de laisser disparaître les choses importantes.",
+        "tags": {
+          "taskLists": "Listes de tâches",
+          "dailyReminders": "Rappels quotidiens",
+          "progressTracking": "Suivi de la progression"
+        }
+      },
+      "accountability": {
+        "eyebrow": "Partenaires de responsabilisation",
+        "title": "Laissez une autre personne vous aider à rester honnête.",
+        "description": "Invitez une personne de confiance, laissez-la voir vos check-ins manqués et avertissez automatiquement vous deux lorsqu'une tâche est en retard.",
+        "tags": {
+          "partnerInvites": "Invitations de partenaire",
+          "emailAlerts": "Alertes e-mail",
+          "sharedAccountability": "Responsabilisation partagée"
+        }
+      }
+    },
+    "cards": {
+      "dailyMonthly": {
+        "title": "Tâches quotidiennes et mensuelles",
+        "description": "Gardez vos habitudes à court terme et vos objectifs à long terme au même endroit pour ne rien perdre."
+      },
+      "partnerSupport": {
+        "title": "Soutien d'un partenaire de responsabilisation",
+        "description": "Invitez quelqu'un à vous aider à rester régulier et recevez des alertes lorsque des check-ins sont manqués."
+      },
+      "emailReminders": {
+        "title": "Rappels automatiques par e-mail",
+        "description": "Avertissez l'utilisateur et son partenaire lorsqu'une tâche dépasse l'heure qu'ils ont définie."
+      }
+    }
+  },
+  "Auth": {
+    "loginPage": "Page de connexion",
+    "registerPage": "Page d'inscription"
+  },
+  "Footer": {
+    "rights": "Tous droits réservés."
   }
 }

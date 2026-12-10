@@ -1,50 +1,42 @@
 "use client";
 
-import { useLocale } from "next-intl";
-import { usePathname } from "next/navigation";
+import { useLocale, useTranslations } from "next-intl";
+import { getPathname } from "@/i18n/routing";
+import { usePathname } from "@/i18n/routing";
 import { routing } from "@/i18n/routing";
 
+const localeNames: Record<string, string> = {
+  en: "English",
+  fr: "Français",
+};
+
 export default function LanguageSwitcher() {
+  const t = useTranslations("Navigation");
   const currentLocale = useLocale();
   const pathname = usePathname();
 
-  const swithcLocale = (newLocale: string) => {
+  const switchLocale = (newLocale: string) => {
     if (newLocale === currentLocale) return;
 
-    // Get the current path without the locale prefix
-    let pathWithoutLocale = pathname;
+    const locale = newLocale as (typeof routing.locales)[number];
+    const newPathname = getPathname({ href: pathname, locale });
 
-    // Remove the current locale from the beginning of the path if present
-    if (pathname.startsWith(`/${currentLocale}`)) {
-      pathWithoutLocale = pathname.replace(`/${currentLocale}`, "");
-    }
-
-    // Build the new path with the new locale
-    const newPathname =
-      pathWithoutLocale === "" || pathWithoutLocale === "/"
-        ? `/${newLocale}`
-        : `/${newLocale}${pathWithoutLocale}`;
-
-    console.log("Debug info:", {
-      currentLocale,
-      pathname,
-      pathWithoutLocale,
-      newPathname,
-    });
+    // Use a full navigation so the server renders the selected locale.
+    // The next-intl middleware handles persisting the locale cookie.
     window.location.href = newPathname;
-    // router.refresh(); // To refresh the page and fetch new translations
   };
 
   return (
     <div>
       <select
-        onChange={(e) => swithcLocale(e.target.value)}
+        aria-label={t("language")}
+        onChange={(e) => switchLocale(e.target.value)}
         value={currentLocale}
         className="border border-gray-300 rounded-md p-2  text-sm bg-slate-950/40"
       >
         {routing.locales.map((locale) => (
           <option key={locale} value={locale}>
-            {locale.toUpperCase()}
+            {localeNames[locale] ?? locale.toUpperCase()}
           </option>
         ))}
       </select>

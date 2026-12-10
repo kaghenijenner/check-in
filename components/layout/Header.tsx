@@ -1,15 +1,15 @@
 "use client";
 
-import Link from "next/link";
 import Image from "next/image";
-// import { useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/routing";
 import LanguageSwitcher from "@/components/layout/LanguageSwitcher";
 import { Menu, X } from "lucide-react";
 import { useState, useRef, useEffect } from "react";
 import Button from "@/components/ui/Button";
 
 export default function Header() {
-  // const t = useTranslations("Home");
+  const t = useTranslations("Navigation");
   const [isMenuOPen, setIsMenuOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
@@ -70,7 +70,12 @@ export default function Header() {
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6">
           {/* Logo Section */}
           <div className="flex items-center gap-3" onClick={closeMenu}>
-            <Image src="/logo.svg" width={44} height={44} alt="Logo" />
+            <Image
+              src="/logo.svg"
+              width={44}
+              height={44}
+              alt={t("logoAlt")}
+            />
             <Link
               href="/"
               className="text-xl font-semibold tracking-wide text-white"
@@ -84,7 +89,7 @@ export default function Header() {
             <Button
               ref={menuButtonRef}
               onClick={toggleMenu}
-              arialLabel="Toggle menu"
+              arialLabel={t("toggleMenu")}
             >
               <Menu className="h-6 w-6 text-white" />
             </Button>
@@ -97,13 +102,13 @@ export default function Header() {
               href="/login"
               className="rounded-full border border-white/10 px-4 py-2 text-sm text-white/80 transition hover:border-white/20 hover:bg-white/5 hover:text-white"
             >
-              Login
+              {t("login")}
             </Link>
             <Link
               href="/register"
               className="rounded-full bg-white px-4 py-2 text-sm font-medium text-slate-950 transition hover:bg-cyan-100"
             >
-              Register
+              {t("register")}
             </Link>
             <LanguageSwitcher />
           </div>
@@ -124,7 +129,7 @@ export default function Header() {
               className="fixed right-0 z-50 h-full w-64 bg-slate-900 shadow-xl sm:hidden animate-in slide-in-from-top"
             >
               <div className="flex justify-end p-4">
-                <Button onClick={closeMenu} arialLabel="Close menu">
+                <Button onClick={closeMenu} arialLabel={t("closeMenu")}>
                   <X className="h-6 w-6 text-white" />
                 </Button>
               </div>
@@ -134,14 +139,14 @@ export default function Header() {
                   onClick={closeMenu}
                   className="rounded-full border border-white/10 px-4 py-3 text-center text-white/80 transition hover:border-white/20 hover:bg-white/5 hover:text-white"
                 >
-                  Login
+                  {t("login")}
                 </Link>
                 <Link
                   href="/register"
                   onClick={closeMenu}
                   className="rounded-full bg-white px-4 py-3 text-center text-sm font-medium text-slate-950 transition hover:bg-cyan-100"
                 >
-                  Register
+                  {t("register")}
                 </Link>
               </div>
             </div>

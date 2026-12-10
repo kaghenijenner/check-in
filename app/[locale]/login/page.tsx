@@ -1,3 +1,7 @@
-export default function Home() {
-  return <div>Login Page</div>;
+import { getTranslations } from "next-intl/server";
+
+export default async function Login() {
+  const t = await getTranslations("Auth");
+
+  return <div>{t("loginPage")}</div>;
 }
