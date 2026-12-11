@@ -1,0 +1,1 @@
+Every time you change or add something in the code, make sure to update the `TODO.md` file and the `CHANGELOG.md` file accordingly. This will help keep track of the changes made and ensure that everyone working on the project is aware of the updates.

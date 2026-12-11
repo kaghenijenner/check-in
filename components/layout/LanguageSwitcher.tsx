@@ -1,9 +1,8 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { getPathname } from "@/i18n/routing";
-import { usePathname } from "@/i18n/routing";
-import { routing } from "@/i18n/routing";
+import { getPathname, routing, usePathname } from "@/i18n/routing";
+import { setManualLocalePreference } from "@/i18n/locale-preference";
 
 const localeNames: Record<string, string> = {
   en: "English",
@@ -20,6 +19,8 @@ export default function LanguageSwitcher() {
 
     const locale = newLocale as (typeof routing.locales)[number];
     const newPathname = getPathname({ href: pathname, locale });
+
+    setManualLocalePreference(locale);
 
     // Use a full navigation so the server renders the selected locale.
     // The next-intl middleware handles persisting the locale cookie.
